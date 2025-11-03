@@ -21,3 +21,5 @@ This Power BI project analyzes Sachin Tendulkar's cricket career from 2002–201
 - `Sachin_Tendulkar_Analysis.pbix` – Power BI dashboard
 - `Sachin_Stats.xlsx` – Dataset used
 - `README.md` – Project documentation
+- Data fetched from : https://www.cricmetric.com/playerstats.py?player=SR+Tendulkar&role=all&format=all&groupby=match&start_date=2002-01-01&end_date=2002-12-31
+
